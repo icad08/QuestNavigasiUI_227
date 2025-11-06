@@ -1,11 +1,13 @@
 package com.example.navigasi.view
 
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.colorResource
+import androidx.compose.ui.res.dimensionResource
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -27,7 +29,12 @@ fun TampilData(
         }){   isiRuang->
         Column ( modifier = Modifier.padding (isiRuang),
             verticalArrangement = Arrangement.SpaceBetween),
+            Column (modifier = Modifier.padding(dimensionResource(id = R.dimen.padding_medium)),
+                verticalArrangement = Arrangement.spacedBy(dimensionResource(id = R.dimen.padding_small))){
+                items.forEach { items ->
 
+                }
+            }
         )
     }
 }
