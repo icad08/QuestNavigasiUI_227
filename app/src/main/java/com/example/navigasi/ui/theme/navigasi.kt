@@ -27,7 +27,12 @@ fun DataApp(
 
             modifier = modifier.padding(isiRuang)){
             composable(route = Navigasi.Formulir.name){
+                FormIsian(
+                    OnSubmitBtnClick = {
+                        navController.navigate(Navigasi.Detail.name)
 
+                    }
+                )
             }
         }
     }
