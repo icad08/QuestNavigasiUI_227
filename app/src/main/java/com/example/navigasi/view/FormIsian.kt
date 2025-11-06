@@ -23,12 +23,12 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.colorResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import com.example.navigasi.R // Asumsi import R ini benar
+import com.example.navigasi.R
 
 @Composable
 fun FormIsian(
     jenisK:List<String> = listOf("Laki-Laki", "Perempuan"),
-    OnSubmitBtnClick : () -> Unit // <- PERBAIKAN 1
+    OnSubmitBtnClick : () -> Unit
 ){
     Scaffold (modifier = Modifier,
         topBar = {
@@ -55,7 +55,7 @@ fun FormIsian(
             HorizontalDivider(modifier = Modifier
                 .padding(all = 20.dp)
                 .width(width = 250.dp),
-                thickness = 1.dp, // <- PERBAIKAN 2
+                thickness = 1.dp,
                 color = Color.Red)
             Row{
                 jenisK.forEach {
@@ -63,7 +63,7 @@ fun FormIsian(
                     Row(verticalAlignment = Alignment.CenterVertically){
                         RadioButton(
                             selected = false,
-                            onClick = {} // <- PERBAIKAN 3
+                            onClick = {}
                         )
                         Text(text = item)
                     }
@@ -81,14 +81,14 @@ fun FormIsian(
                 modifier = Modifier
                     .width(width = 250.dp),
                 label = {Text(text = "Alamat")},
-                onValueChange = {} // <- PERBAIKAN 4
+                onValueChange = {}
             )
             Spacer(modifier = Modifier.height(height = 30.dp))
             Button(
                 modifier = Modifier.fillMaxWidth(fraction = 1f),
                 onClick = OnSubmitBtnClick
             ){
-                Text(text = "Submit") // <- PERBAIKAN 5
+                Text(text = "Submit")
             }
         }
     }
