@@ -2,6 +2,7 @@ package com.example.navigasi.view
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -40,7 +41,9 @@ fun TampilData(
                             fontWeigth = FontWeight.Bold,
                             fontFamily = FontFamily.Cursive, fontSize = 22.sp)
                     }
+                    HorizontalDivider(thickness = 1.dp, color = Color.Cyan)
                 }
+
             }
         )
     }
