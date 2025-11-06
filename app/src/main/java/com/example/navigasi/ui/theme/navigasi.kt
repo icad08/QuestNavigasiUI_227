@@ -1,5 +1,6 @@
 package com.example.navigasi.ui.theme
 
+import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -24,7 +25,10 @@ fun DataApp(
             navController = navController,
             startDestination = Navigasi.Formulir.name,
 
+            modifier = modifier.padding(isiRuang)){
+            composable(route = Navigasi.Formulir.name){
 
-        )
+            }
+        }
     }
 }
