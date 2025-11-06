@@ -1,5 +1,6 @@
 package com.example.navigasi.view
 
+import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -23,5 +24,10 @@ fun TampilData(
                 title = {Text(text = stringResource(id = R.string.tampil), color = Color.White)},
                 colors = TopAppBarDefaults.mediumTopAppBarColors(colorResource(id = R.color.teal_700))
             )
-        }){}
+        }){   isiRuang->
+        Column ( modifier = Modifier.padding (isiRuang),
+            verticalArrangement = Arrangement.SpaceBetween),
+
+        )
+    }
 }
